@@ -54,8 +54,8 @@ Then search for <IfModule alias_module> and replace the whole thing with the fol
     #
     ScriptAlias /cgi-bin/ "C:/xampp/cgi-bin/"
 
-Alias /nhvbsr "C:/devel/web/php/nhvbsr"
-        <Directory "C:/devel/web/php/nhvbsr">
+	Alias /nhvbsr "C:\devel\web\php\unhm-nhvbsr0"
+        <Directory "C:\devel\web\php\unhm-nhvbsr0">
         Options Indexes FollowSymLinks Includes ExecCGI
         AllowOverride All
         Order allow,deny
@@ -63,6 +63,7 @@ Alias /nhvbsr "C:/devel/web/php/nhvbsr"
         Require all granted
     </Directory>
 </IfModule>
+
 Step 3 - Tortoise SVN
 Now that XAMPP is configured properly, you need to download the actual source files.
 

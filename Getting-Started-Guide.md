@@ -70,7 +70,7 @@ Download and install Tortoise SVN - http://tortoisesvn.net/downloads.html
 
 In the folder you created, "C:/devel/web/php/nhvbsr", right click the folder and use the Tortoise SVN's Import ability. It will ask for a URL, use the following:
 
-https://unhm-nhvbsr.googlecode.com/svn/trunk
+https://github.com/ChromeTemplar/nhlakes_unhm
 You may need to create an account. Work with Professor Nelson if you have issues viewing and downloading the files.
 
 ## Step 4 - Installing the Database

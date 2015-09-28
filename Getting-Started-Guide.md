@@ -64,7 +64,23 @@ Then search for <IfModule alias_module> and replace the whole thing with the fol
     </Directory>
 </IfModule>
 
-Step 3 - Tortoise SVN
+### Testing the Alias
+Without source files downloaded, we won't know if the alias works unless we create a file.  If you haven't already, create a folder at C:\devel\web\php.  From there, create the folders to complete this path:
+
+C:\devel\web\php\unhm-nhvbsr0\trunk\src\php
+
+In the directory, create a text file called index.html.  The contents of the file can be:
+
+***
+
+``Hello There!``
+
+***
+
+
+Now open a browser and point it to localhost/nhvbsr.  You know you set everything up successfully when you see "Hello There!" in your browser.
+
+## Step 3 - Tortoise SVN
 Now that XAMPP is configured properly, you need to download the actual source files.
 
 Download and install Tortoise SVN - http://tortoisesvn.net/downloads.html

@@ -54,8 +54,8 @@ Then search for <IfModule alias_module> and replace the whole thing with the fol
     #
     ScriptAlias /cgi-bin/ "C:/xampp/cgi-bin/"
 
-	Alias /nhvbsr "C:\devel\web\php\unhm-nhvbsr0"
-        <Directory "C:\devel\web\php\unhm-nhvbsr0">
+	Alias /nhvbsr "C:\devel\web\php\unhm-nhvbsr0\trunk\src\php"
+        <Directory "C:\devel\web\php\unhm-nhvbsr0\trunk\src\php">
         Options Indexes FollowSymLinks Includes ExecCGI
         AllowOverride All
         Order allow,deny

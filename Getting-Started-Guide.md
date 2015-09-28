@@ -17,52 +17,51 @@ In XAMPP, beside Apache, click on the 'Config' button and open 'httpd.conf'.
 
 Search for DocumentRoot which should look like:
 
-DocumentRoot "C:/xampp/htdocs"
-<Directory "C:/xampp/htdocs">
+    DocumentRoot "C:/xampp/htdocs"
+    <Directory "C:/xampp/htdocs">
+
 Replace it with:
 
-DocumentRoot "C:\devel\web\"
-<Directory "C:\devel\web\">
-Then search for <IfModule alias_module> and replace the whole thing with the following:
+    DocumentRoot "C:\devel\web\"
+    <Directory "C:\devel\web\">
 
-<IfModule alias_module>
-    #
-    # Redirect: Allows you to tell clients about documents that used to 
-    # exist in your server's namespace, but do not anymore. The client 
-    # will make a new request for the document at its new location.
-    # Example:
-    # Redirect permanent /foo http://www.example.com/bar
+Then search for `<IfModule alias_module>` and replace the whole thing with the following:
 
-    #
-    # Alias: Maps web paths into filesystem paths and is used to
-    # access content that does not live under the DocumentRoot.
-    # Example:
-    # Alias /webpath /full/filesystem/path
-    #
-    # If you include a trailing / on /webpath then the server will
-    # require it to be present in the URL.  You will also likely
-    # need to provide a <Directory> section to allow access to
-    # the filesystem path.
-
-    #
-    # ScriptAlias: This controls which directories contain server scripts. 
-    # ScriptAliases are essentially the same as Aliases, except that
-    # documents in the target directory are treated as applications and
-    # run by the server when requested rather than as documents sent to the
-    # client.  The same rules about trailing "/" apply to ScriptAlias
-    # directives as to Alias.
-    #
-    ScriptAlias /cgi-bin/ "C:/xampp/cgi-bin/"
-
-	Alias /nhvbsr "C:\devel\web\nhlakes_unhm\trunk\php"
-        <Directory "C:\devel\web\nhlakes_unhm\trunk\php">
-        Options Indexes FollowSymLinks Includes ExecCGI
-        AllowOverride All
-        Order allow,deny
-        Allow from all
-        Require all granted
-    </Directory>
-</IfModule>
+    <IfModule alias_module>
+        #
+        # Redirect: Allows you to tell clients about documents that used to 
+        # exist in your server's namespace, but do not anymore. The client 
+        # will make a new request for the document at its new location.
+        # Example:
+        # Redirect permanent /foo http://www.example.com/bar
+        #
+        # Alias: Maps web paths into filesystem paths and is used to
+        # access content that does not live under the DocumentRoot.
+        # Example:
+        # Alias /webpath /full/filesystem/path
+        #
+        # If you include a trailing / on /webpath then the server will
+        # require it to be present in the URL.  You will also likely
+        # need to provide a <Directory> section to allow access to
+        # the filesystem path.
+        #
+        # ScriptAlias: This controls which directories contain server scripts. 
+        # ScriptAliases are essentially the same as Aliases, except that
+        # documents in the target directory are treated as applications and
+        # run by the server when requested rather than as documents sent to the
+        # client.  The same rules about trailing "/" apply to ScriptAlias
+        # directives as to Alias.
+        #
+        ScriptAlias /cgi-bin/ "C:/xampp/cgi-bin/"
+	    Alias /nhvbsr "C:\devel\web\nhlakes_unhm\trunk\php"
+            <Directory "C:\devel\web\nhlakes_unhm\trunk\php">
+            Options Indexes FollowSymLinks Includes ExecCGI
+            AllowOverride All
+            Order allow,deny
+            Allow from all
+            Require all granted
+        </Directory>
+    </IfModule>
 
 ### Testing the Alias
 Without source files downloaded, we won't know if the alias works unless we create a file.  If you haven't already, create a folder at C:\devel\web.  From there, create the folders to complete this path:

@@ -21,8 +21,8 @@ DocumentRoot "C:/xampp/htdocs"
 <Directory "C:/xampp/htdocs">
 Replace it with:
 
-DocumentRoot "C:\devel\web\php"
-<Directory "C:\devel\web\php">
+DocumentRoot "C:\devel\web\"
+<Directory "C:\devel\web\">
 Then search for <IfModule alias_module> and replace the whole thing with the following:
 
 <IfModule alias_module>
@@ -54,8 +54,8 @@ Then search for <IfModule alias_module> and replace the whole thing with the fol
     #
     ScriptAlias /cgi-bin/ "C:/xampp/cgi-bin/"
 
-	Alias /nhvbsr "C:\devel\web\php\unhm-nhvbsr0\trunk\src\php"
-        <Directory "C:\devel\web\php\unhm-nhvbsr0\trunk\src\php">
+	Alias /nhvbsr "C:\devel\web\nhlakes_unhm\trunk\php"
+        <Directory "C:\devel\web\nhlakes_unhm\trunk\php">
         Options Indexes FollowSymLinks Includes ExecCGI
         AllowOverride All
         Order allow,deny
@@ -65,9 +65,9 @@ Then search for <IfModule alias_module> and replace the whole thing with the fol
 </IfModule>
 
 ### Testing the Alias
-Without source files downloaded, we won't know if the alias works unless we create a file.  If you haven't already, create a folder at C:\devel\web\php.  From there, create the folders to complete this path:
+Without source files downloaded, we won't know if the alias works unless we create a file.  If you haven't already, create a folder at C:\devel\web.  From there, create the folders to complete this path:
 
-C:\devel\web\php\unhm-nhvbsr0\trunk\src\php
+C:\devel\web\nhlakes_unhm\trunk\php
 
 In the directory, create a text file called index.html.  The contents of the file can be:
 

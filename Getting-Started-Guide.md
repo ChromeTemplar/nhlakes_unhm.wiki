@@ -142,9 +142,6 @@ Again, make sure you install the correct version for your OS.
 Once installed, you need to designate a workspace. Use the following:
 
 c:/devel/web/php/unhm_nhvbsr/php
-Next part - No idea!
 
-## Step 7 - XDebug for Eclipse
-I have no idea how to do this. Someone else write the guide.
 
-Credit to Forest for helping figure out the steps!
+

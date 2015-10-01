@@ -84,11 +84,13 @@ Now that XAMPP is configured properly, you need to download the actual source fi
 
 Download and install Tortoise SVN - http://tortoisesvn.net/downloads.html
 
-In the folder you created, "C:/devel/web/php/nhvbsr", right click the folder and use the Tortoise SVN's Import ability. It will ask for a URL, use the following:
+If you haven't yet, create this folder: "C:/devel/web". Right click this folder and use the Tortoise SVN's Checkout ability. It will ask for a URL, use the following:
 
 https://github.com/ChromeTemplar/nhlakes_unhm
 
 You may need to create an account. Work with Professor Nelson if you have issues viewing and downloading the files.
+
+
 
 ## Step 4 - Installing the Database
 The database is already a part of the files you downloaded, it simply needs to be installed into the XAMPP MySQL server.
@@ -99,7 +101,8 @@ In XAMPP, click on the 'Shell' button to open up a command prompt ready for MySQ
 
 Type the following, ignoring anything with a # in front of it:
 
-mysql -u root
+    mysql -u root
+
 The above command activates mysql and gives you the appropriate permissions to do what you're about to do.
 
 Next, you need to bring in the database, create the tables, etc. You can do this a number of ways. The easiest way is to open up the database in NotePad?++ copy everything, paste it directly into the cmd prompt, and hit enter. Otherwise you can use a mysql command to pull in the file. The choice is yours.

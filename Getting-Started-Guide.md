@@ -88,8 +88,9 @@ If you haven't yet, create this folder: "C:/devel/web". Right click this folder 
 
 https://github.com/ChromeTemplar/nhlakes_unhm
 
-You may need to create an account. Work with Professor Nelson if you have issues viewing and downloading the files.
+For the check out directory, use "C:\devel\web\nhlakes_unhm".
 
+You may need to create an account. Work with Professor Nelson if you have issues viewing and downloading the files.
 
 
 ## Step 4 - Installing the Database

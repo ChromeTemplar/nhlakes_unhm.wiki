@@ -139,9 +139,16 @@ In order to view the code, we will use Eclipse for PHP. You can download that he
 http://www.eclipse.org/downloads/packages/eclipse-php-developers/lunasr1
 Again, make sure you install the correct version for your OS.
 
-Once installed, you need to designate a workspace. Use the following:
+Once Eclipse is installed, you need to designate a workspace. Use the following:
 
-c:/devel/web/php/unhm_nhvbsr/php
+    c:/devel/web/php/unhm_nhvbsr/php
 
+1. To create the project files, go to File=>New.  In the pop-up menu, select PHP project.
+1. Use nhvbsr as the project name
+1. Under contents, select the "Create project at existing location (from existing source)"
+1. Browse to where the source files are: C:\devel\web\nhlakes_unhm
+1. Click the "Finish" button
+
+To run the application inside Eclipse, navigate to index.php in the C:\devel\web\nhlakes_unhm\trunk\php folder.  Right click on it.  From the pop-up menu select "Run As..", and select "PHP Web Application".
 
 

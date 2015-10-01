@@ -106,14 +106,32 @@ Type the following, ignoring anything with a # in front of it:
 
 The above command activates mysql and gives you the appropriate permissions to do what you're about to do.
 
-Next, you need to bring in the database, create the tables, etc. You can do this a number of ways. The easiest way is to open up the database in NotePad?++ copy everything, paste it directly into the cmd prompt, and hit enter. Otherwise you can use a mysql command to pull in the file. The choice is yours.
+Next, you need to bring in the database, create the tables and populate them. Use this mySql command:
 
-If successful, it should start working and adding content to the running database.
+    source C:\devel\web\nhlakes_unhm\trunk\php\DB\FINALinCLASS.sql
+
+Type "show tables" to see the tables added.  
+
+    +------------------+
+    | Tables_in_nhvbsr |
+    +------------------+
+    | boatramp         |
+    | invasivesurvey   |
+    | lakehostgroup    |
+    | lakehostmember   |
+    | role             |
+    | sessiondetail    |
+    | summary          |
+    | town             |
+    | user             |
+    | waterbody        |
+    +------------------+
+    10 rows in set (0.00 sec)
 
 ## Step 5 - Quick Test
-We now have completed enough steps to actually test it. In your web browser, type in 'localhost' with Apache and MySQL running.
+We now have completed enough steps to actually test it. In your web browser, type in 'localhost\nhvbsr' with Apache and MySQL running.
 
-If you've done everything correctly, it should bring up a root directory. Choose NHVBSR, and that should take you into a login screen.
+If you've done everything correctly, that should take you into a login screen.  Login using jSmith and password.
 
 ## Step 6 - Eclipse
 In order to view the code, we will use Eclipse for PHP. You can download that here:

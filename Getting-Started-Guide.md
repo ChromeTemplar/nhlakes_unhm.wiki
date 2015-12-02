@@ -151,4 +151,87 @@ Once Eclipse is installed, you need to designate a workspace. Use the following:
 
 To run the application inside Eclipse, navigate to index.php in the C:\devel\web\nhlakes_unhm\trunk\php folder.  Right click on it.  From the pop-up menu select "Run As..", and select "PHP Web Application".
 
+## Step 7 - Debugging Local PHP Files
+
+This procedure demonstrates how to debug a file using the internal debugger or your server's debugger:
+
+1.Inside a PHP project, create a PHP file, called "debug", and copy-paste the example code into it. ( Click here to see the code .) 
+
+
+2.Set a breakpoint at line 103 by double-clicking the marker bar to the left of the editor window.
+ A blue ball will appear.
+
+
+3.Save the file.
+
+
+4.Click the arrow next to the debug button debug_icon.png on the toolbar and select Debug Configurations... -or- select Run | Debug Configurations from the main menu -or- right-click the file in PHP Explorer view and select Debug Configurations....
+ A Debug dialog will appear.
+
+
+5.Double-click the PHP Script option to create a new debug configuration.
+
+
+
+6.Enter a name for the new configuration.
+
+
+7.To debug the file using your PHP Executable debugger, select the PHP Executable option in the Debugger Location category. 
+
+
+8.Under PHP File, click Browse and select the "debug" file.
+
+
+9.Ensure that the 'Break at First Line' Breakpoint checkbox is selected.
+
+
+9.Click Apply and then Debug.
+
+
+10.Click Yes if asked whether to open the PHP Debug Perspective.
+
+
+11.A number of views will open with information about your script.
+
+
+12.The Debug View is where the debug stack trace is displayed and the debugging process can be monitored and controlled.The debugging process will currently have stopped where your first <?php label appears.
+
+13.Click the Resume icon resume_icon.png to continue to the breakpoint.
+
+
+14.Click Step Into step_into_icon.png. The Debugger goes into the function defined in line 103 and advances to line 77.
+
+
+15.The Variable view will now display various information about the relevant variables and parameters through which the function was reached.
+
+
+16.In the editor window, place and hold the cursor over $worker_name, $worker_address, and $worker_phone. A tooltip appears displaying the variable values.
+
+
+17.Click Step Return. debug_step_return_icon.png The cursor returns to line 103.
+ The Debug Output view will display the HTML output created up until the breakpoint, while the Browser Output view will show the current output to a browser.
+
+
+18.In the Debug view, click Resume resume_icon.png  until the debugging process is terminated.
+ Notice that as the debugging process progresses, the Debug Output and Browser Output displays are updated.
+
+
+19.The console view will display any errors or warnings about your script. In this case, it will display a Notice about an undefined variable on line 105.
+
+
+20.Click on the PHP Perspective icon to return to normal editing mode.
+
+
+21.To run the debugging process again, click the arrow next to the debug icon debug_icon.png on the toolbar and select your configuration -or- select** Debug Configurations**... and double-click your configuration from the "Debug" dialog.
+ Clicking the debug icon will debug the last executed launch configuration.
+
+ 
+
+ 
+ 
+
+
+
+
+
 

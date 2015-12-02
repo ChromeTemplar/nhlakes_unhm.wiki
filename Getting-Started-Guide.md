@@ -155,7 +155,7 @@ To run the application inside Eclipse, navigate to index.php in the C:\devel\web
 
 This procedure demonstrates how to debug a file using the internal debugger or your server's debugger:
 
-1.Inside a PHP project, create a PHP file, called "debug", and copy-paste the example code into it. ( Click here to see the code .) 
+1.Inside a PHP project, create a PHP file, called "debug", and copy-paste the example code into it. 
 
 
 2.Set a breakpoint at line 103 by double-clicking the marker bar to the left of the editor window.

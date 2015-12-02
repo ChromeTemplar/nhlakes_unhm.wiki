@@ -157,7 +157,9 @@ Files can be debugged using PDT 's internal debugger.
 
 This procedure demonstrates how to debug a file using the internal debugger or your server's debugger:
 
-1.Inside a PHP project, create a PHP file, called "debug", and copy-paste the example code into it. 
+1.Inside a PHP project, create a PHP file, called "debug", and copy-paste the example code into it (use link)
+
+http://www.eclipse.org/pdt/help/html/debugger_code_.htm
 
 
 2.Set a breakpoint at line 103 by double-clicking the marker bar to the left of the editor window.

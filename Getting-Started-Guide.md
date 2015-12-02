@@ -222,7 +222,7 @@ This procedure demonstrates how to debug a file using the internal debugger or y
 20.Click on the PHP Perspective icon to return to normal editing mode.
 
 
-21.To run the debugging process again, click the arrow next to the debug icon debug_icon.png on the toolbar and select your configuration -or- select** Debug Configurations**... and double-click your configuration from the "Debug" dialog.
+21.To run the debugging process again, click the arrow next to the debug icon debug_icon.png on the toolbar and select your configuration -or- select Debug Configurations... and double-click your configuration from the "Debug" dialog.
  Clicking the debug icon will debug the last executed launch configuration.
 
  
